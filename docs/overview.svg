@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 347" width="1080" height="347" font-family="Arial, Liberation Sans, sans-serif" role="img"><title>From episode files to a podcast feed</title>
+<rect width="1080" height="347" rx="20" fill="#101f30"/>
+<rect x="36" y="28" width="6" height="32" rx="3" fill="#ffbe7f"/>
+<text x="58" y="55" fill="white" font-size="32" font-weight="700">From episode files to a podcast feed</text>
+<rect x="36" y="86" width="308" height="184" rx="13" fill="#1c3349"/>
+<path d="M3 14v10m6-15v20m7-26v32m7-27v22m7-19v16m6-13v10" transform="translate(57 106)" stroke="#ffbe7f" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="56" y="183" fill="white" font-size="25" font-weight="700">Source files</text>
+<text x="56" y="218" fill="#e7f0fa" font-size="20" font-weight="400">Read feed.yaml, cover art</text>
+<text x="56" y="244" fill="#e7f0fa" font-size="20" font-weight="400">and the local MP3 files.</text>
+<path d="M353 178h22m-9-9 9 9-9 9" fill="none" stroke="#ffbe7f" stroke-width="3"/>
+<rect x="386" y="86" width="308" height="184" rx="13" fill="#1c3349"/>
+<path d="M35 19a16 16 0 1 1-5-12M11 17l8 9 16-20" transform="translate(407 106)" stroke="#ffbe7f" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="406" y="183" fill="white" font-size="25" font-weight="700">Validation</text>
+<text x="406" y="218" fill="#e7f0fa" font-size="20" font-weight="400">Check required fields,</text>
+<text x="406" y="244" fill="#e7f0fa" font-size="20" font-weight="400">dates, paths and sizes.</text>
+<path d="M703 178h22m-9-9 9 9-9 9" fill="none" stroke="#ffbe7f" stroke-width="3"/>
+<rect x="736" y="86" width="308" height="184" rx="13" fill="#1c3349"/>
+<path d="M4 5a30 30 0 0 1 30 30M4 15a20 20 0 0 1 20 20M4 31a4 4 0 1 1 8 0a4 4 0 1 1-8 0" transform="translate(757 106)" stroke="#ffbe7f" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="756" y="183" fill="white" font-size="25" font-weight="700">RSS 2.0</text>
+<text x="756" y="218" fill="#e7f0fa" font-size="20" font-weight="400">Write feed.xml using the</text>
+<text x="756" y="244" fill="#e7f0fa" font-size="20" font-weight="400">public media URLs.</text>
+<text x="36" y="317" fill="#ffbe7f" font-size="21" font-weight="700">Use --check to validate all five episodes without writing a file.</text>
+</svg>
